@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "1",
+      "views": 1,
+      "isDeleted": false
+    },
+    {
+      "id": "2",
+      "title": "2",
+      "views": 2,
+      "isDeleted": true
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "1",
+      "postId": "1",
+      "isDeleted": false
+    },
+    {
+      "id": "2",
+      "text": "2",
+      "postId": "2",
+      "isDeleted": false
+    },
+    {
+      "id": "3",
+      "text": "5",
+      "postId": "5",
+      "isDeleted": false
+    }
+  ]
+}
